@@ -25,7 +25,7 @@ This NPM module and GitHub repo contains SonarWatch's token lists.
 - [Polygon](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.polygon.tokenlist.json)
 - [Scroll](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.scroll.tokenlist.json)
 - [Sei](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.sei.tokenlist.json)
-- [Solana](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.solana.tokenlist.json)
+- [Solana](https://github.com/shichuan08/token-lists/releases/latest/download/sonarwatch.solana.tokenlist.json)
 - [Sui](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.sui.tokenlist.json)
 - [zkSync](https://github.com/sonarwatch/token-lists/releases/latest/download/sonarwatch.zksync.tokenlist.json)
 

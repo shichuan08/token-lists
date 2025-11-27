@@ -122,7 +122,7 @@
     "name": "Solana",
     "addressType": "solana",
     "chainId": 101,
-    "logoURI": "https://raw.githubusercontent.com/sonarwatch/token-lists/main/images/lists/sw_solana.png",
+    "logoURI": "https://raw.githubusercontent.com/shichuan08/token-lists/main/images/lists/sw_solana.png",
     "rpcEndpoint": "https://api.mainnet-beta.solana.com"
   },
   "sui": {
